@@ -1,0 +1,86 @@
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>한국도로공사 시설 이용 안내</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <!-- 상단 기관명 -->
+        <header class="header">
+            <h1 id="company">한국도로공사</h1>
+        </header>
+
+        <!-- 언어 선택 -->
+        <nav class="language-menu">
+            <button class="lang-btn active"
+                    data-lang="ko"
+                    onclick="changeLanguage('ko')">
+                한국어
+            </button>
+
+            <button class="lang-btn"
+                    data-lang="en"
+                    onclick="changeLanguage('en')">
+                English
+            </button>
+
+            <button class="lang-btn"
+                    data-lang="ja"
+                    onclick="changeLanguage('ja')">
+                日本語
+            </button>
+
+            <button class="lang-btn"
+                    data-lang="zh"
+                    onclick="changeLanguage('zh')">
+                中文
+            </button>
+        </nav>
+
+        <!-- 시설 안내 -->
+        <section class="info-card">
+            <div class="info-icon">ⓘ</div>
+
+            <h2 id="title">시설 이용 안내</h2>
+
+            <p id="description">
+                안전하고 편리한 시설 이용을 위해
+                안내사항을 확인해 주세요.
+            </p>
+        </section>
+
+        <!-- 연락처 안내 -->
+        <section class="contact-card">
+            <h2 id="contactTitle">문의 및 불편사항</h2>
+
+            <p id="contactDescription">
+                시설 이용 중 불편사항이나 문의사항이
+                있으시면 아래 연락처로 문의해 주세요.
+            </p>
+
+            <a class="call-button" href="tel:15882504">
+                <span id="callText">☎ 전화 문의</span>
+                <strong>1588-2504</strong>
+            </a>
+        </section>
+
+        <!-- 하단 정보 -->
+        <footer>
+            © Korea Expressway Corporation
+        </footer>
+
+    </main>
+</body>
+</html>
