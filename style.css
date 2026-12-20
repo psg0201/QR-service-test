@@ -192,7 +192,44 @@ footer {
     }
 }
 
-<button class="map-button"
-        onclick="location.href='map.html'">
-    휴게소 안내도 보기 →
-</button>
+/* 휴게소 안내도 버튼 */
+.map-button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 16px 20px;
+
+    background-color: #174c80;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 17px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    box-sizing: border-box;
+
+    box-shadow: 0 4px 10px rgba(23, 76, 128, 0.15);
+    transition: all 0.2s ease;
+}
+
+/* 마우스를 올렸을 때 */
+.map-button:hover {
+    background-color: #123d68;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(23, 76, 128, 0.25);
+}
+
+/* 버튼을 눌렀을 때 */
+.map-button:active {
+    transform: scale(0.97);
+}
+
+/* 키보드 접근성 */
+.map-button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
