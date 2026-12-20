@@ -191,3 +191,8 @@ footer {
         font-size: 22px;
     }
 }
+
+<button class="map-button"
+        onclick="location.href='map.html'">
+    휴게소 안내도 보기 →
+</button>
